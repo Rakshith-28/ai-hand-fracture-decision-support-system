@@ -7,7 +7,7 @@ from PIL import Image, UnidentifiedImageError
 from torch import nn
 from torchvision import models, transforms
 
-
+# Define project paths for the trained model and decision threshold report.
 PROJECT = Path(__file__).resolve().parent
 DEFAULT_MODEL = PROJECT / "model_output" / "best_model.pt"
 THRESHOLD_REPORT = PROJECT / "model_output" / "decision_threshold.json"
