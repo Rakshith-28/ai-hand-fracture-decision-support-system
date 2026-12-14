@@ -13,7 +13,7 @@ DEFAULT_MODEL = PROJECT / "model_output" / "best_model.pt"
 THRESHOLD_REPORT = PROJECT / "model_output" / "decision_threshold.json"
 SUPPORTED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
 
-
+# Load and validate the trained MobileNetV3-Large model checkpoint.
 def build_model(checkpoint_path=DEFAULT_MODEL):
     checkpoint_path = Path(checkpoint_path)
     if not checkpoint_path.is_file():
